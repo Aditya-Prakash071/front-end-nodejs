@@ -4,8 +4,6 @@ import axios from "axios";
 const Feed = () => {
   const [post, setPost] = useState([]);
 
-
-
     useEffect(()=>{
     axios.get("http://localhost:3000/posts").then((res)=>{
         console.log(res,"res")
